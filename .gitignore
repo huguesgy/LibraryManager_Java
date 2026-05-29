@@ -1,0 +1,7 @@
+# Fichiers compilés Java
+*.class
+
+# Dossiers générés par l'IDE
+.idea/
+out/
+*.iml
